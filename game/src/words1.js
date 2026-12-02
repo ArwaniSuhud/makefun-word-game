@@ -1,0 +1,37 @@
+// SPELLBLADE word list, part 1 of 3: short common words, 3-4 letters.
+// Every word here was written for this game. main.js merges all three parts
+// into one lookup set; words.js (world) checks a spelled word against it.
+
+export const WORDS_1 = [
+  'cat', 'dog', 'sun', 'run', 'fun', 'big', 'red', 'hot', 'cup', 'hat',
+  'bat', 'rat', 'pig', 'cow', 'hen', 'egg', 'ant', 'bee', 'fly', 'sky',
+  'sea', 'car', 'bus', 'box', 'bag', 'bed', 'leg', 'arm', 'eye', 'ear',
+  'lip', 'toe', 'mud', 'pen', 'ink', 'key', 'map', 'man', 'boy', 'top',
+  'low', 'wet', 'dry', 'old', 'new', 'sad', 'mad', 'far', 'near', 'fast',
+  'jump', 'swim', 'read', 'sing', 'song', 'play', 'game', 'word', 'fire', 'wind',
+  'rain', 'snow', 'star', 'moon', 'fish', 'bird', 'tree', 'rock', 'gold', 'king',
+  'love', 'hope', 'luck', 'hero', 'wolf', 'bear', 'lion', 'frog', 'duck', 'goat',
+  'deer', 'crab', 'snail', 'mouse', 'horse', 'sheep', 'apple', 'bread', 'milk', 'rice',
+  'cake', 'soup', 'meat', 'salt', 'sugar', 'water', 'juice', 'pizza', 'pasta', 'honey',
+  'candy', 'lemon', 'grape', 'peach', 'melon', 'berry', 'cherry', 'banana', 'orange', 'potato',
+  'tomato', 'onion', 'carrot', 'pepper', 'cheese', 'butter', 'coffee', 'cookie', 'donut', 'cold',
+  'warm', 'slow', 'dark', 'light', 'bright', 'brave', 'quick', 'smart', 'happy', 'angry',
+  'proud', 'calm', 'kind', 'fair', 'true', 'free', 'safe', 'door', 'wall', 'roof',
+  'floor', 'room', 'home', 'town', 'city', 'road', 'path', 'hill', 'lake', 'river',
+  'ocean', 'beach', 'sand', 'stone', 'grass', 'leaf', 'flower', 'garden', 'forest', 'jungle',
+  'desert', 'island', 'bridge', 'tower', 'castle', 'palace', 'market', 'school', 'doctor', 'teacher',
+  'farmer', 'singer', 'writer', 'painter', 'driver', 'pilot', 'soldier', 'captain', 'friend', 'family',
+  'mother', 'father', 'sister', 'brother', 'baby', 'child', 'woman', 'people', 'person', 'human',
+  'heart', 'brain', 'dream', 'sleep', 'awake', 'smile', 'laugh', 'dance', 'music', 'guitar',
+  'piano', 'drum', 'story', 'poem', 'book', 'page', 'letter', 'magic', 'spell', 'sword',
+  'shield', 'armor', 'battle', 'fight', 'power', 'skill', 'quest', 'dragon', 'monster', 'ghost',
+  'spirit', 'witch', 'wizard', 'knight', 'pirate', 'thief', 'hunter', 'warrior', 'archer', 'priest',
+  'angel', 'demon', 'giant', 'fairy', 'goblin', 'troll', 'ogre', 'elf', 'dwarf', 'vampire',
+  'zombie', 'mummy', 'robot', 'rocket', 'planet', 'galaxy', 'comet', 'meteor', 'cosmos', 'orbit',
+  'earth', 'mars', 'venus', 'saturn', 'jupiter', 'pluto', 'solar', 'lunar', 'winter', 'summer',
+  'spring', 'autumn', 'season', 'morning', 'evening', 'sunrise', 'sunset', 'cloud', 'storm', 'thunder',
+  'rainbow', 'breeze', 'frost', 'flame', 'ember', 'smoke', 'ash', 'dust', 'iron', 'steel',
+  'silver', 'copper', 'crystal', 'diamond', 'ruby', 'pearl', 'silk', 'wool', 'cotton', 'leather',
+  'paper', 'glass', 'metal', 'wood', 'chair', 'table', 'lamp', 'clock', 'phone', 'screen',
+  'camera', 'mirror', 'window', 'kitchen', 'crown', 'throne', 'jewel', 'sailor',
+];
